@@ -248,8 +248,8 @@ Load the segmentation in Freeview:
 
 ```bash
 freeview \
-${BASE}/${COHORT}/derivatives/cerebnet/outputs/<subject>/fastsurfer/mri/orig/001.mgz \
-${BASE}/${COHORT}/derivatives/cerebnet/outputs/<subject>/fastsurfer/mri/cerebellum.CerebNet.nii.gz:colormap=lut:lut=${BASE}/${COHORT}/code/FreeSurferColorLUT.txt:opacity=0.4
+${BASE}/${COHORT}/derivatives/cerebnet/1.0/ses-1/fastsurfer/<subject>/mri/orig/001.mgz \
+${BASE}/${COHORT}/derivatives/cerebnet/1.0/ses-1/fastsurfer/<subject>/mri/cerebellum.CerebNet.nii.gz:colormap=lut:lut=${BASE}/${COHORT}/code/FreeSurferColorLUT.txt:opacity=0.4
 ```
 
 Ensure you use a [recent FreeSurferColorLUT.txt](https://github.com/Deep-MI/FastSurfer/blob/dev/FastSurferCNN/config/FreeSurferColorLUT.txt) that includes CerebNet labels.
